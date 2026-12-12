@@ -1,106 +1,28 @@
-<div align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=palash0216"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=palash0216&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=palash0216&mode=dark&v=2026-11-11" width="100%" alt="Palash Mishra's repositories as an aquarium" />
+</picture></a>
 
-# ✨ Palash Mishra ✨
+<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-<p><em>A Master’s student and B. Tech graduate in Computer Science and Engineering with experience in Prompt Engineering and a strong foundation in Artificial Intelligence and web application development. Passionate about exploring emerging Technologies, I am seeking new opportunities to expand my expertise, contribute to innovative projects, and make a meaningful impact.</em></p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=palash0216&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=palash0216&mode=dark&v=2026-11-11" width="100%" alt="About Palash Mishra: CSE || C || CPP || Python || AI-ML || Front-end Dev || AR-VR-MR || Competitive Prog || DSA" />
+</picture>
 
-<hr>
+<a href="https://github.com/palash0216/Visualization_As1"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=palash0216&i=0&r=Visualization_As1&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=palash0216&i=0&r=Visualization_As1&mode=dark&v=2026-11-11" width="49%" alt="Visualization_As1: " /></picture></a> <a href="https://github.com/palash0216/Task-Manager--Python-FastApi-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=palash0216&i=1&r=Task-Manager--Python-FastApi-&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=palash0216&i=1&r=Task-Manager--Python-FastApi-&mode=dark&v=2026-11-11" width="49%" alt="Task-Manager--Python-FastApi-: " /></picture></a>
+<a href="https://github.com/palash0216/Portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=palash0216&i=2&r=Portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=palash0216&i=2&r=Portfolio&mode=dark&v=2026-11-11" width="49%" alt="Portfolio: " /></picture></a> <a href="https://github.com/palash0216/Certificates"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=palash0216&i=3&r=Certificates&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=palash0216&i=3&r=Certificates&mode=dark&v=2026-11-11" width="49%" alt="Certificates: Have A look on my Achievements" /></picture></a>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=palash0216&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=palash0216&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, CSS, C++, HTML, JavaScript, Python" />
+</picture>
 
-## 🔭 I'm currently working on
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=palash0216&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-log?username=palash0216&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<div align="center"><p>I am doing my Master's in Computer Science in Digital Media from Bauhaus University Weimar, Germany</p></div>
+<a href="https://github.com/palash0216">GitHub</a>
 
-## 🌱 I'm currently learning
-
-<div align="center"><p>I am always passionate to try new things.</p></div>
-
-## 👀 I'm interested in
-
-<div align="center"><p>I have several fields of interest and they are coding, learning technical stuff, football, arts and design, gaming, and many more that need to be explored.</p></div>
-
-## 👀 Visitor Count
-
-<!-- ⚠️ Important: Replace 'palash0216' with your actual GitHub username in the URL below -->
-<p align="center">
-  <img src="https://profile-counter.glitch.me/palash0216/count.svg" />
-  <br>Thank you for visiting my profile! Come back soon!
-</p>
-
-## 🏆 GitHub Trophies
-
-<!-- ⚠️ Important: Replace 'palash0216' with your actual GitHub username in the URL below -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=palash0216&theme=flat&column=7&margin-w=15&margin-h=15" />
-</p>
-
-## 📊 GitHub Stats
-
-<!-- ⚠️ Important: Replace 'palash0216' with your actual GitHub username in the URL below -->
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=palash0216&show_icons=true&theme=buefy&include_all_commits=true&count_private=true"/>
-</div>
-
-## 🔝 Most Used Languages
-
-<!-- ⚠️ Important: Replace 'palash0216' with your actual GitHub username in the URL below -->
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palash0216&layout=compact&langs_count=10&theme=buefy"/>
-</div>
-
-## 🔥 Contribution Streak
-
-<!-- ⚠️ Important: Replace 'palash0216' with your actual GitHub username in the URL below -->
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=palash0216&theme=buefy&hide_border=false" />
-</div>
-
-## 💻 Tech Stack
-
-<div align="center">
-
-**🎨 Frontend**
-
-`React` • `HTML5` • `CSS3`
-
-**⚙️ Backend**
-
-`Node.js` • `Express` • `Laravel` • `Django` • `MySQL` • `MongoDB`
-
-**🚀 DevOps**
-
-`Docker` • `AWS` • `GitHub Actions`
-
-**🧠 AI/ML**
-
-`TensorFlow` • `PyTorch` • `Scikit-Learn` • `OpenCV` • `Pandas` • `NumPy`
-
-**💬 Languages**
-
-`C++` • `C#` • `C` • `Python` • `PHP`
-
-</div>
-
-## 🌐 Socials
-
-<div align="center">
-
-<a href="https://github.com/palash0216"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"></a> <a href=" www.linkedin.com/in/palash54mis"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"></a> 
-
-</div>
-
-## 📫 How to reach me
-
-<div align="center">
-
-**Email:** palashmishra54@gmail.com
-**Phone:** +49 1637132252
-
-</div>
-
-<div align="center">
-
-✨ *Thanks for visiting my profile! Have a wonderful day!* ✨
-
-</div>
+<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=palash0216">GitSkins</a></sub>
